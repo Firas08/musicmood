@@ -1,0 +1,163 @@
+# ================================
+# Backend (Java/Maven/Spring Boot)
+# ================================
+
+# Maven build output
+backend/target/
+backend/*.class
+
+# Maven wrapper
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# IDE files
+backend/.idea/
+backend/*.iml
+backend/.vscode/
+backend/.settings/
+backend/.classpath
+backend/.project
+
+# Logs
+backend/*.log
+backend/logs/
+
+# Spring Boot
+backend/spring.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ================================
+# Frontend (Node.js/React/Vite)
+# ================================
+
+# Dependencies
+frontend/node_modules/
+node_modules/
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# Environment variables
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# IDE files
+frontend/.vscode/
+frontend/.idea/
+
+# Logs
+frontend/*.log
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Testing
+frontend/coverage/
+
+# Vite
+frontend/.vite/
+
+# ================================
+# Database
+# ================================
+
+# PostgreSQL local data
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+data/
+postgres-data/
+
+# ================================
+# Sensitive Files
+# ================================
+
+# Environment variables (root and all subdirectories)
+.env
+.env.local
+.env.*.local
+*.env
+
+# API keys and credentials
+**/application.properties
+**/application-*.properties
+backend/src/main/resources/application.properties
+backend/src/main/resources/application-*.properties
+secrets/
+credentials/
+
+# Spotify API credentials
+*spotify-credentials*
+*SPOTIFY_CLIENT*
+
+# ================================
+# General IDE and OS
+# ================================
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.settings/
+.classpath
+.project
+bin/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# NetBeans
+nbproject/
+nbbuild/
+dist-nb/
+nbdist/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory
+
+# ================================
+# Temporary and Cache Files
+# ================================
+
+# General temp files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.bak
+
+# Logs
+*.log
+
+# ================================
+# Claude Code
+# ================================
+
+# Optional: Uncomment if you don't want to track Claude Code config
+.claude/
+ backend/.claude/
+ frontend/.claude/
